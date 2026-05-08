@@ -1,6 +1,6 @@
 # Hi, I'm Madhava Narra 👋
 
-AI/ML engineer with hands-on experience building machine learning systems from the ground up — from data tools and classical algorithms through CNNs, LSTMs, NLP pipelines, and medical AI applications.
+AI/ML engineer with hands-on experience building machine learning systems from the ground up from data tools and classical algorithms through CNNs, LSTMs, NLP pipelines, and medical AI applications.
 
 ---
 
